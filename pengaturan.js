@@ -9,5 +9,5 @@ const CONFIG_APP = {
 
     // 2. Google Drive API Key (Penting agar galeri bisa memuat foto)
     googleApiKey: "AIzaSyDuuxdqVTgvIX8mLky2W8jMfsit00wGf9Y",
-    whatsappAdmin: "0895394799342" // <-- TAMBAHKAN BARIS INI (Ganti dengan nomor WA admin)
+    whatsappAdmin: "+62895394799342" // <-- TAMBAHKAN BARIS INI (Ganti dengan nomor WA admin)
 };
